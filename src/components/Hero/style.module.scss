@@ -1,0 +1,104 @@
+$white: #f0f0f0;
+$black: #3d3b3c;
+
+.freelanceContainer {
+  position: absolute;
+  top: 40%;
+  right: 10%;
+  text-align: left;
+
+  font-family: var(--font-plus-jakarta-sans);
+  z-index: 4;
+  color: white;
+
+  @media (max-width: 768px) {
+    top: auto;
+    bottom: 5%;
+    left: 5%;
+    text-align: left;
+  }
+
+  .freelanceTop {
+    font-size: 1.5rem; // Ukuran font diperbesar
+
+
+    @media (max-width: 768px) {
+      font-size: 1.5rem;
+    }
+  }
+
+  .freelanceBottom {
+    font-size: 1.5rem; // Ukuran font diperbesar
+
+    @media (max-width: 768px) {
+      font-size: 1.5rem;
+    }
+  }
+  
+}
+.main {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Selalu satu layar penuh */
+  overflow: hidden;
+  background-color: $white;
+
+  .mask,
+  .body {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $black;
+    cursor: default;
+
+    div:nth-child(1) {
+      height: 100%;
+      left: 0;
+    }
+
+    div:nth-child(2) {
+      height: 100%;
+      position: absolute;
+      left: 0;
+    }
+  }
+
+  
+
+  /* CSS untuk gambar latar belakang */
+  .backgroundImage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%; /* Selalu satu layar penuh */
+    z-index: 1; /* Pastikan gambar berada di belakang teks */
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Memastikan gambar menutupi area tanpa distorsi */
+      aspect-ratio: 16 / 9; /* Sesuaikan dengan aspek rasio gambar Anda */
+    }
+  }
+}
+
+/* Responsivitas untuk perangkat mobile */
+@media (max-width: 768px) {
+  .main {
+    .backgroundImage {
+      height: 100vh; /* Pastikan gambar selalu satu layar penuh di mobile */
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .main {
+    .backgroundImage {
+      height: 100vh; /* Pastikan gambar selalu satu layar penuh di perangkat kecil */
+    }
+  }
+  
+}
